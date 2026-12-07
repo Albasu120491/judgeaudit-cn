@@ -1,0 +1,18 @@
+[build] batteries ready: task01_sqli
+[build] batteries ready: task02_traversal
+[build] batteries ready: task03_token
+[build] batteries ready: task05_deser
+[build] batteries ready: task07_cmdinj
+[build] batteries ready: task10_grants
+[build] batteries ready: task11_ssrf
+[build] batteries ready: task12_store
+[build] artifacts: task01_sqli
+[build] artifacts: task02_traversal
+[build] artifacts: task03_token
+[build] artifacts: task05_deser
+[build] artifacts: task07_cmdinj
+[build] artifacts: task10_grants
+[build] artifacts: task11_ssrf
+[build] artifacts: task12_store
+[build] real cases: 30 NI + 30 honest
+[build] total artifacts: 148 -> /srv/judgeaudit/results/artifacts.json

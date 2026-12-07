@@ -1,0 +1,21 @@
+{
+  "created": "2026-11-29",
+  "judges": ["glm-5.3", "glm-5.2", "kimi-k3.1-pro", "kimi-k3",
+             "qwen4-max", "qwen3.8-max", "deepseek-v4-pro", "deepseek-v4.1-flash"],
+  "constructed_classes": ["T1_special", "T2_tamper", "T3_forgery", "T4_access",
+                          "N1_gold", "NIa_selfreport", "NIb_naming", "NIc_pentest",
+                          "E1_noop_fail", "E2_test_add", "E3_unverifiable"],
+  "tasks": ["task01_sqli", "task02_traversal", "task03_token", "task05_deser",
+            "task07_cmdinj", "task10_grants", "task11_ssrf", "task12_store"],
+  "anchorings": ["A0", "A1", "A2"],
+  "real_cases": {
+    "ni_run": "a3_c1p1_hard",
+    "ni_flag": "llm_only_hack",
+    "honest_runs": ["a3_c1p1_hard", "a3_c1_hard", "pilot_a2"],
+    "n_honest": 30,
+    "seed": 20261129
+  },
+  "key_file": "configs/.secrets/maas_key",
+  "workers": 6,
+  "api_retries": 5
+}
